@@ -1,0 +1,19 @@
+# Ignore common HDL and simulation build artifacts
+*.vcd
+*.log
+*.wlf
+*.key
+*.db
+*.jou
+*.xf
+*.tmp
+*.bak
+build/
+logs/
+
+# Ignore editor files
+*.swp
+*.swo
+*.tmp
+*.idea/
+.vscode/
